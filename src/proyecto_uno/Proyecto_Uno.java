@@ -8,9 +8,9 @@ public class Proyecto_Uno {
     public static void main(String[] args) {
         //declaración de variables
         String nombreEstudiante;
-        String nombreMateria;
+        String nombreAsignatura;
         String aprovadoReprovado = "APROBADO";
-        String materiaAprovadoReprovado = "APROBADA";        
+        String asignaturaAprovadoReprovado = "APROBADA";        
         int cantidadMateriasReprobadas=0;
         int cantidadMateriasAprobadas=0;
         int cantidadMaterias;
@@ -32,12 +32,12 @@ public class Proyecto_Uno {
         for (int i = 0; i < cantidadMaterias; i++) {
             System.out.println("Materia " + (i + 1) + ":");
             System.out.print("Nombre de la materia: ");
-            nombreMateria = entrada.nextLine();
+            nombreAsignatura = entrada.nextLine();
             System.out.print("Calificacion de la materia (0-100): ");
             calificacion = Double.parseDouble(entrada.nextLine());
             sumaCalificaciones+=calificacion;
             if (calificacion < 60) {
-                materiaAprovadoReprovado = "REPROBADA";
+                asignaturaAprovadoReprovado = "REPROBADA";
                 cantidadMateriasReprobadas++;
              
             }else{
@@ -49,7 +49,7 @@ public class Proyecto_Uno {
             if (calificacion < calificacionMasBaja) {
                 calificacionMasBaja = calificacion;
             }
-            System.out.println("Materia "+ nombreMateria + " está "+ materiaAprovadoReprovado);
+            System.out.println("Materia "+ nombreAsignatura + " está "+ asignaturaAprovadoReprovado);
 
         }
         promedio=sumaCalificaciones/cantidadMaterias;
