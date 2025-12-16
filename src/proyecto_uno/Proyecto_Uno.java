@@ -21,14 +21,13 @@ public class Proyecto_Uno {
         double sumaCalificaciones = 0;
 
         Scanner entrada = new Scanner(System.in);
-
-        System.out.println("=== SISTEMA DE GESTION DE CALIFICACIONES === \n");
+        System.out.println("==== SISTEMA DE GESTION DE CALIFICACIONES ==== \n");
        
         System.out.print("Ingrese el nombre del estudiante: ");
         nombreEstudiante = entrada.nextLine();
-        System.out.print("Ingrese el numero de materias del estudiante: ");
+        System.out.print("Ingrese la cantidad de materias del estudiante: ");
         cantidadMaterias = Integer.parseInt(entrada.nextLine());
-        System.out.println("--- Ingreso de calificaciones ---");
+        System.out.println("---- Ingreso de calificaciones ----");
 
         for (int i = 0; i < cantidadMaterias; i++) {
             System.out.println("Materia " + (i + 1) + ":");
@@ -55,7 +54,7 @@ public class Proyecto_Uno {
         }
         promedio=sumaCalificaciones/cantidadMaterias;
         entrada.nextLine();
-        System.out.println("=== RESUMEN DE CALIFICACIONES ===");
+        System.out.println("==== RESUMEN DE CALIFICACIONES ====");
         System.out.println("Cantidad de materias: " +cantidadMaterias);
         System.out.println("Calificacion mas baja: " +calificacionMasBaja);
         System.out.println("Calificacion mas alta: " +calificacionMasAlta);
@@ -64,7 +63,5 @@ public class Proyecto_Uno {
         System.out.println("Materias aprobadas: "+cantidadMateriasAprobadas );
         System.out.println("Materias reprobadas: "+cantidadMateriasReprobadas );
         
-        
     }
-
 }
